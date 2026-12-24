@@ -1,0 +1,325 @@
+/* CityFix stylesheet */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f6f8;
+  color: #222222;
+  line-height: 1.5;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 30px 0;
+}
+
+h1, h2, h3 {
+  color: #0b5d7a;
+  margin-bottom: 10px;
+}
+
+a {
+  color: #0b5d7a;
+}
+
+/* ---------- header and navbar ---------- */
+header {
+  background-color: #0b5d7a;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #ffc107;
+}
+
+#menuBtn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 26px;
+}
+
+/* ---------- home page banner ---------- */
+.hero {
+  background-color: #0b5d7a;
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 34px;
+}
+
+.hero p {
+  margin: 10px 0 20px 0;
+}
+
+.btn {
+  background-color: #ffc107;
+  color: black;
+  border: none;
+  padding: 10px 22px;
+  font-size: 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #e0a800;
+}
+
+/* ---------- cards using grid ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.grid.two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid.four {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #d0dde3;
+}
+
+.big-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #0b5d7a;
+}
+
+.green {
+  color: #28a745;
+}
+
+.red {
+  color: #dc3545;
+}
+
+/* ---------- form ---------- */
+form {
+  max-width: 550px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #d0dde3;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #999999;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 14px;
+}
+
+.message {
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 4px;
+}
+
+.success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.fail {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* ---------- status colours ---------- */
+.badge {
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.Submitted {
+  background-color: #6c757d;
+}
+
+.In-Review {
+  background-color: #fd7e14;
+}
+
+.In-Progress {
+  background-color: #007bff;
+}
+
+.Resolved {
+  background-color: #28a745;
+}
+
+/* ---------- tracking steps ---------- */
+.steps {
+  display: flex;
+  margin: 20px 0;
+}
+
+.step {
+  flex: 1;
+  text-align: center;
+}
+
+.dot {
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 50%;
+  background-color: #bbbbbb;
+  color: white;
+  margin: 0 auto 5px auto;
+}
+
+.step.done .dot {
+  background-color: #28a745;
+}
+
+/* ---------- table ---------- */
+.table-box {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  min-width: 550px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #d0dde3;
+}
+
+th {
+  background-color: #0b5d7a;
+  color: white;
+}
+
+td select {
+  margin: 0;
+  padding: 4px;
+}
+
+.filters {
+  display: flex;
+  max-width: 450px;
+  margin: 15px 0;
+}
+
+.filters select {
+  margin-right: 10px;
+}
+
+footer {
+  background-color: #0b5d7a;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+/* ---------- mobile view ---------- */
+@media (max-width: 800px) {
+  .grid, .grid.four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  #menuBtn {
+    display: block;
+  }
+
+  nav {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 8px 0 0 0;
+  }
+
+  .grid, .grid.two, .grid.four {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+}

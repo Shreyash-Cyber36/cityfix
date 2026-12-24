@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CityFix - report potholes, garbage and streetlight problems and track their status.">
+  <title>Home | CityFix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a href="index.html" class="logo">City<span>Fix</span></a>
+      <button id="menuBtn">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="report.html">Report Issue</a></li>
+        <li><a href="track.html">Track Status</a></li>
+        <li><a href="issues.html">Public Issues</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Your City. Your Voice. Fixed.</h1>
+      <p>Report potholes, garbage and broken streetlights, and track your complaint until it is resolved.</p>
+      <a href="report.html" class="btn">Report an Issue</a>
+    </section>
+
+    <section class="section container">
+      <div class="grid">
+        <div class="card"><div class="big-number" id="totalCount">0</div><p>Total Complaints</p></div>
+        <div class="card"><div class="big-number green" id="resolvedCount">0</div><p>Resolved</p></div>
+        <div class="card"><div class="big-number red" id="pendingCount">0</div><p>Pending</p></div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>What can you report?</h2>
+      <div class="grid">
+        <article class="card"><h3>Potholes</h3><p>Damaged roads that cause accidents and traffic jams.</p></article>
+        <article class="card"><h3>Garbage</h3><p>Overflowing bins and uncollected waste.</p></article>
+        <article class="card"><h3>Streetlights</h3><p>Broken lights that make streets unsafe at night.</p></article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>How it works</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Report</h3><p>Fill the form with issue type and location.</p></div>
+        <div class="card"><h3>2. Get Ticket ID</h3><p>You receive a unique ID like CF-123456.</p></div>
+        <div class="card"><h3>3. Track</h3><p>See the status from Submitted to Resolved.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 CityFix | SDG 11: Sustainable Cities and Communities</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
