@@ -6,7 +6,7 @@ Micro Project - Skill Based Laboratory I (Web Technology)
 First Year, Cyber Security | Shah & Anchor Kutchhi Engineering College
 **SDG 11: Sustainable Cities and Communities**
 
-**Live demo:** https://YOUR-USERNAME.github.io/cityfix/
+**Live demo:** https://Shreyash-Cyber36.github.io/cityfix/
 
 ## Features
 - Report an issue with form validation (name, mobile number, category, location, description)
